@@ -1,6 +1,7 @@
 {
   "name": "music-axlz-bff",
   "type": "module",
+  "packageManager": "bun@1.5.0",
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
